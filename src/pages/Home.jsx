@@ -240,7 +240,7 @@ const Home = () => {
 
       {/* --- HERO SECTION --- */}
       <section className="flex flex-col items-center justify-center text-center space-y-8 mb-24 md:mb-40 animate-in fade-in zoom-in duration-1000">
-        <h1 className="text-6xl md:text-[10rem] font-black tracking-normal text-jade-900 uppercase leading-tight select-none drop-shadow-sm">
+        <h1 className="text-5xl sm:text-6xl md:text-8xl lg:text-[10rem] font-black tracking-normal text-jade-900 uppercase leading-tight select-none drop-shadow-sm">
           {shopName.split(' ')[0]} <span className="text-jade-400/50">{shopName.split(' ')[1] || ""}</span>
         </h1>
 
