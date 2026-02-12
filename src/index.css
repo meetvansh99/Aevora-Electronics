@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    /* 👇 Jade Silk Background */
+    background-color: #F0F4ED;
+    background-image:
+      radial-gradient(at 0% 0%, rgba(191, 216, 193, 0.4) 0px, transparent 50%),
+      radial-gradient(at 100% 0%, rgba(78, 126, 93, 0.1) 0px, transparent 50%),
+      radial-gradient(at 100% 100%, rgba(240, 244, 237, 1) 0px, transparent 50%),
+      radial-gradient(at 0% 100%, rgba(191, 216, 193, 0.2) 0px, transparent 50%);
+
+    @apply text-jade-900 min-h-screen font-sans antialiased;
+    background-attachment: fixed;
+  }
+}
+
+/* 👇 Ultimate Glassmorphism Utility - Light Mode */
+.glass-panel {
+  @apply bg-white/40 backdrop-blur-xl border border-jade-600/10 shadow-glass;
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F0F4ED;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #BFD8C1;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4E7E5D;
+}
